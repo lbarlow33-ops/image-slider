@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dear Santa - Christmas Wishlist</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    min-height: 100vh;
+    background:
+    linear-gradient(rgba(0,35,15,.7),rgba(0,0,0,.8)),
+    url("https://images.unsplash.com/photo-1418985991508-e47386d96a71?w=1920");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header {
+    text-align: center;
+    padding: 45px 15px;
+}
+
+header h1 {
+    font-size: 55px;
+    color: gold;
+    text-shadow: 3px 3px 8px black;
+}
+
+.letter {
+    background: #fff8e7;
+    color: #333;
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 40px;
+    border-radius: 15px;
+    border: 4px solid gold;
+    box-shadow: 0 5px 25px black;
+    line-height: 1.9;
+    font-size: 19px;
+}
+
+.letter h2 {
+    text-align: center;
+    color: #b31325;
+    margin-bottom: 20px;
+}
+
+.letter p {
+    margin-bottom: 15px;
+}
+
+h2.wishlist-title {
+    text-align: center;
+    color: gold;
+    margin: 45px 10px 25px;
+    font-size: 32px;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.category {
+    background: rgba(0,65,30,.9);
+    border: 2px solid gold;
+    border-radius: 18px;
+    padding: 45px 15px;
+    text-align: center;
+    transition: .3s;
+}
+
+.category:hover {
+    transform: translateY(-8px);
+    background: #a30f22;
+}
+
+.category span {
+    display: block;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.category h3 {
+    font-size: 26px;
+}
+
+footer {
+    text-align: center;
+    padding: 45px;
+    color: gold;
+    font-size: 22px;
+}
+
+.snow {
+    position: fixed;
+    top: -20px;
+    color: white;
+    pointer-events: none;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to { transform: translateY(110vh); }
+}
+
+@media(max-width:600px) {
+    .letter {
+        margin: 15px;
+        padding: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎄 Dear Santa 🎄</h1>
+</header>
+
+<div class="letter">
+
+    <h2>Dear Santa,</h2>
+
+    <p>
+        Thank you for all you do.
+        Thanks for helping kids around the world.
+        You are very kind.
+    </p>
+
+    <p>
+        Have a great Christmas.
+        You're the best!
+    </p>
+
+    <p>
+        This is what I want for Christmas:
+    </p>
+
+</div>
+
+<h2 class="wishlist-title">🎁 My Christmas Wishlist 🎁</h2>
+
+<div class="categories">
+
+    <div class="category">
+        <span>👕</span>
+        <h3>Tennis Shirts</h3>
+    </div>
+
+    <div class="category">
+        <span>🧢</span>
+        <h3>Tennis Hats</h3>
+    </div>
+
+    <div class="category">
+        <span>🎮</span>
+        <h3>PS5</h3>
+    </div>
+
+    <div class="category">
+        <span>🕹️</span>
+        <h3>PS5 Games</h3>
+    </div>
+
+    <div class="category">
+        <span>🚲</span>
+        <h3>Bike Stuff</h3>
+    </div>
+
+</div>
+
+<footer>
+    🎄 Merry Christmas, Santa! 🎄
+</footer>
+
+<script>
+for(let i = 0; i < 45; i++) {
+    const snow = document.createElement("div");
+    snow.className = "snow";
+    snow.textContent = "❄";
+    snow.style.left = Math.random()*100 + "vw";
+    snow.style.animationDuration = (Math.random()*5+5)+"s";
+    snow.style.animationDelay = Math.random()*5+"s";
+    snow.style.fontSize = (Math.random()*15+10)+"px";
+    document.body.appendChild(snow);
+}
+</script>
+
+</body>
+</html>
+
+
+
